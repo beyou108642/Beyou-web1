@@ -1,0 +1,69 @@
+@media (max-width: 1024px) {
+  .hero-grid,
+  .split-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-grid,
+  .team-grid,
+  .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-visual {
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    top: 0.65rem;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 0;
+    width: min(260px, 90vw);
+    border-radius: 16px;
+    padding: 0.8rem;
+    background: rgba(10, 20, 46, 0.95);
+    border: 1px solid var(--border);
+    display: none;
+    flex-direction: column;
+  }
+
+  .site-nav.open {
+    display: flex;
+  }
+
+  .stats-grid,
+  .feature-grid,
+  .team-grid,
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 4.2rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn {
+    width: 100%;
+  }
+
+  .hero-cta {
+    width: 100%;
+  }
+
+  .dashboard-card {
+    right: 50%;
+    transform: translate(50%, -50%);
+  }
+}

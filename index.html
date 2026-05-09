@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="A futuristic dental clinic platform for AI-assisted diagnostics and precision oral care."
+  />
+  <meta
+    name="keywords"
+    content="dental clinic, AI dentistry, oral diagnostics, smile care, dental technology"
+  />
+  <meta name="theme-color" content="#060c1f" />
+  <title>BE YOU | Advanced Dental Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <div id="loader" class="loader-overlay" aria-live="polite">
+    <div class="loader-core"></div>
+    <p>Initializing Bio-AI Interface...</p>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <canvas id="particleCanvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header glass" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#hero" class="brand">BE YOU</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#technology" class="nav-link">Technology</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#team" class="nav-link">Team</a>
+        <a href="#news" class="nav-link">News</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">AI-Enhanced Dental Clinic</p>
+          <h1>High Precision Dental Diagnostics</h1>
+          <p class="hero-subtitle">
+            BE YOU combines digital imaging, smart screening, and AI-assisted analysis to detect oral health issues
+            early with speed, comfort, and treatment clarity.
+          </p>
+          <div class="hero-cta">
+            <a href="#technology" class="btn btn-primary">Learn More</a>
+            <a href="#contact" class="btn btn-secondary">Application</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" id="parallaxScene">
+          <div class="orb orb-a"></div>
+          <div class="orb orb-b"></div>
+          <div class="orb orb-c"></div>
+          <div class="molecule molecule-a"></div>
+          <div class="molecule molecule-b"></div>
+          <div class="dashboard-card glass">
+            <h3>SmileScan Live</h3>
+            <p>AI oral imaging insights in real-time</p>
+            <div class="chart-bars">
+              <span style="--h: 48%"></span>
+              <span style="--h: 72%"></span>
+              <span style="--h: 56%"></span>
+              <span style="--h: 88%"></span>
+              <span style="--h: 64%"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container stats-grid">
+        <article class="stat-card glass reveal">
+          <h3><span class="counter" data-target="98">0</span>%</h3>
+          <p>Diagnostic Accuracy</p>
+        </article>
+        <article class="stat-card glass reveal">
+          <h3><span class="counter" data-target="50">0</span>%</h3>
+          <p>Faster Assessment</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="technology" class="section">
+      <div class="container split-grid">
+        <div class="tech-image glass reveal">
+          <img
+            src="https://images.unsplash.com/photo-1579165466741-7f35e4755660?auto=format&fit=crop&w=1200&q=80"
+            alt="Advanced digital dentistry and diagnostics"
+            loading="lazy"
+          />
+        </div>
+        <div class="tech-content reveal">
+          <p class="eyebrow">About The Technology</p>
+          <h2>AI-Powered Digital Dental Workflow</h2>
+          <p>
+            Our clinic workflow combines 3D dental imaging, chairside scans, and intelligent analysis to identify
+            cavities, gum risk, and structural concerns early for more personalized care planning.
+          </p>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="icon">01</span>
+              <div>
+                <h4>Digital Oral Scan</h4>
+                <p>Comfort-first imaging with high-resolution intraoral capture.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="icon">02</span>
+              <div>
+                <h4>AI Treatment Analysis</h4>
+                <p>Scan data transformed into actionable treatment recommendations.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="icon">03</span>
+              <div>
+                <h4>Care Plan Delivery</h4>
+                <p>Clear, secure treatment plans shared instantly with patients.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Core Capabilities</p>
+          <h2>Built For Modern Precision Dentistry</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card glass reveal"><h3>Non-invasive Detection</h3><p>Early insight with patient comfort.</p></article>
+          <article class="feature-card glass reveal"><h3>Laser Dentistry</h3><p>Minimally invasive care with improved comfort and recovery.</p></article>
+          <article class="feature-card glass reveal"><h3>Machine Learning</h3><p>Smarter recommendations from ongoing case patterns.</p></article>
+          <article class="feature-card glass reveal"><h3>Fast Processing</h3><p>Rapid turnaround from scan to consultation.</p></article>
+          <article class="feature-card glass reveal"><h3>Real-time Reports</h3><p>Live treatment visuals for patient communication.</p></article>
+          <article class="feature-card glass reveal"><h3>Secure Dental Data</h3><p>Encryption-first architecture with strict controls.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Dental Specialists</p>
+          <h2>Dentists, Orthodontists, Oral Care Experts</h2>
+        </div>
+        <div class="team-grid">
+          <article class="team-card glass reveal">
+            <h3>Dr. Aisha Tan</h3>
+            <p class="role">Chief Dental Surgeon</p>
+            <p>Leads advanced restorative and preventive dentistry with 12+ years of patient care.</p>
+          </article>
+          <article class="team-card glass reveal">
+            <h3>Dr. Ethan Cole</h3>
+            <p class="role">Head of Digital Dentistry</p>
+            <p>Integrates AI-assisted diagnostics and precision imaging into everyday practice.</p>
+          </article>
+          <article class="team-card glass reveal">
+            <h3>Maya Santos</h3>
+            <p class="role">Director of Patient Experience</p>
+            <p>Designs smooth, comfort-focused care journeys from first consultation to follow-up.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Publications & News</p>
+          <h2>Latest Scientific Updates</h2>
+        </div>
+        <div class="news-grid" id="newsGrid"></div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Patient Feedback</p>
+          <h2>Families Trust BE YOU Dental Care</h2>
+        </div>
+        <div class="testimonial-slider glass" id="testimonialSlider">
+          <article class="testimonial active">
+            <p>"BE YOU helped us catch issues early and made every treatment step easy to understand."</p>
+            <h4>Patient, City Smile Center</h4>
+          </article>
+          <article class="testimonial">
+            <p>"From scan to treatment plan, everything felt fast, modern, and reassuring."</p>
+            <h4>Patient, Family Dental Network</h4>
+          </article>
+          <article class="testimonial">
+            <p>"The clinic combines premium care with smart technology that actually improves outcomes."</p>
+            <h4>Patient, CareSphere Dental</h4>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="section">
+      <div class="container">
+        <div class="newsletter glass reveal">
+          <h2>Stay Updated</h2>
+          <p>Get oral care tips, clinic updates, and smile health insights.</p>
+          <form id="newsletterForm" class="inline-form" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="newsletterEmail" name="email" placeholder="you@company.com" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p id="newsletterMessage" class="form-message" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contact Us</p>
+          <h2>Book Your Dental Consultation</h2>
+        </div>
+        <form id="contactForm" class="contact-form glass reveal" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="contactMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a href="#hero" class="brand">BE YOU</a>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="#technology">Technology</a>
+        <a href="#features">Features</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="social-links">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Twitter">x</a>
+        <a href="#" aria-label="YouTube">yt</a>
+      </div>
+    </div>
+    <div class="container legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="tel:010101010101">Contact: 010101010101</a>
+      <p>© <span id="year"></span> BE YOU. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
